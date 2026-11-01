@@ -249,6 +249,7 @@
     "sound_lobbychat": "ロビーチャット受信",
     "sound_gamechat": "対局室チャット受信",
     "sound_button": "ボタン操作音",
+    "sound_notator": "棋譜読み上げ",
     "sound_byoyomi": "秒読み",
     "byoyomi_kitao": "女流棋士読み上げ (北尾まどか女流三段)",
     "byoyomi_yamato": "女流棋士読み上げ (高橋和女流三段)",
