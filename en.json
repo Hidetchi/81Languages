@@ -293,7 +293,12 @@
     "square_advisor": "Touched square preview",
     "off": "OFF",
     "right_handed": "Right-hander",
-    "left_handed": "Left-hander"
+    "left_handed": "Left-hander",
+    "effects": "Effects",
+    "setup_order": "Setup order",
+    "none": "None",
+    "ohashi_style": "Ohashi Style",
+    "ito_style": "Ito Style"
   },
   "new_game": {
     "title": "Create new game",
