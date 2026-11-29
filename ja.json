@@ -298,7 +298,10 @@
     "setup_order": "開始局面の並べ順",
     "none": "なし",
     "ohashi_style": "大橋流",
-    "ito_style": "伊藤流"
+    "ito_style": "伊藤流",
+    "piece_jitter": "駒の揺らぎ",
+    "weak": "弱",
+    "strong": "強"
   },
   "new_game": {
     "title": "新規対局の作成",

@@ -298,7 +298,10 @@
     "setup_order": "Setup order",
     "none": "None",
     "ohashi_style": "Ohashi Style",
-    "ito_style": "Ito Style"
+    "ito_style": "Ito Style",
+    "piece_jitter": "Piece jitter",
+    "weak": "Subtle",
+    "strong": "Strong"
   },
   "new_game": {
     "title": "Create new game",
