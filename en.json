@@ -301,7 +301,8 @@
     "ito_style": "Ito Style",
     "piece_jitter": "Piece jitter",
     "weak": "Subtle",
-    "strong": "Strong"
+    "strong": "Strong",
+    "text_size": "Chat text size"
   },
   "new_game": {
     "title": "Create new game",

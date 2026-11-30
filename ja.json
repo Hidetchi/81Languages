@@ -301,7 +301,8 @@
     "ito_style": "伊藤流",
     "piece_jitter": "駒の揺らぎ",
     "weak": "弱",
-    "strong": "強"
+    "strong": "強",
+    "text_size": "チャットの文字サイズ"
   },
   "new_game": {
     "title": "新規対局の作成",
